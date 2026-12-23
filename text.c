@@ -1,3 +1,0 @@
-hello
-naresh
-satys here
